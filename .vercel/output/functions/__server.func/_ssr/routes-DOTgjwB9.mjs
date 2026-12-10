@@ -411,7 +411,7 @@ function GuideApp() {
 							}),
 							/* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {
 								className: "mt-0.5 block text-xs leading-snug text-ink/70",
-								children: "The Education Revolution Pocket Guide, Volume 28: Opossum Boxes"
+								children: "Blue and the Awesome Dudes Mini Field Guides, Volume 28: Opossum Boxes"
 							}),
 							/* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {
 								className: "block text-xs text-ink/60",
@@ -946,7 +946,7 @@ function GuideApp() {
 						}),
 						/* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", {
 							className: "mt-10 max-w-3xl text-sm leading-relaxed text-ink/60",
-							children: "Providing a nest box is optional shelter, not a permit to handle wildlife. Rules for boxes, water, feeding, trapping, relocating, and keeping wild animals differ by city, county, HOA, and state. This guide cannot say what is legal where you live. Before you install a den, leave out water, touch an animal, or move one, ask your state wildlife agency. Wildlife rehabilitation requires whatever permit your state demands. If you are not a licensed rehabilitator, do not try to raise orphans — call one. This is not wildlife control and not veterinary advice. Blue and the Awesome Dudes are not responsible for bites, ticks, property damage, or legal trouble. Part of The Education Revolution pocket guide series. Privacy: This guide does not collect your name, email, or any personal information. Your build checklist is saved only on your own device."
+							children: "Providing a nest box is optional shelter, not a permit to handle wildlife. Rules for boxes, water, feeding, trapping, relocating, and keeping wild animals differ by city, county, HOA, and state. This guide cannot say what is legal where you live. Before you install a den, leave out water, touch an animal, or move one, ask your state wildlife agency. Wildlife rehabilitation requires whatever permit your state demands. If you are not a licensed rehabilitator, do not try to raise orphans — call one. This is not wildlife control and not veterinary advice. Blue and the Awesome Dudes are not responsible for bites, ticks, property damage, or legal trouble. Part of the Blue and the Awesome Dudes Mini Field Guides series. Privacy: This guide does not collect your name, email, or any personal information. Your build checklist is saved only on your own device."
 						})
 					]
 				})

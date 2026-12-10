@@ -62,7 +62,7 @@ export function GuideApp() {
           <a href="#top" className="min-w-0 max-w-xs sm:max-w-sm">
             <span className="block font-display text-lg font-semibold tracking-tight">Hollow Home</span>
             <span className="mt-0.5 block text-xs leading-snug text-ink/70">
-              The Education Revolution Pocket Guide, Volume 28: Opossum Boxes
+              Blue and the Awesome Dudes Mini Field Guides, Volume 28: Opossum Boxes
             </span>
             <span className="block text-xs text-ink/60">by Blue and the Awesome Dudes</span>
           </a>
@@ -483,7 +483,7 @@ export function GuideApp() {
             state demands. If you are not a licensed rehabilitator, do not try to raise
             orphans — call one. This is not wildlife control and not veterinary advice. Blue
             and the Awesome Dudes are not responsible for bites, ticks, property damage, or
-            legal trouble. Part of The Education Revolution pocket guide series. Privacy: This
+            legal trouble. Part of the Blue and the Awesome Dudes Mini Field Guides series. Privacy: This
             guide does not collect your name, email, or any personal information. Your build
             checklist is saved only on your own device.
           </p>
